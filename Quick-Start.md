@@ -19,8 +19,8 @@ runner.addTestSuite(suite);
 
 // Create TestCase
 test_sum = new TestCase(function() {
-	var sum = 2 + 3;
-	self.assertEqual(sum, 5);
+	var _sum = 2 + 3;
+	assertEqual(_sum, 5);
 }, "test_sum");
 
 // Add TestCase to TestSuite
