@@ -9,19 +9,19 @@ The most basic elements that Crispy needs to function are a TestRunner, TestSuit
 
 ```gml
 // Create TestRunner
-runner = new TestRunner();
+runner = new TestRunner("runner");
 
 // Create TestSuite
-suite = new TestSuite();
+suite = new TestSuite("suite");
 
 // Add TestSuite to TestRunner
 runner.addTestSuite(suite);
 
 // Create TestCase
-test_sum = new TestCase(function() {
+test_sum = new TestCase("test_sum", function() {
 	var _sum = 2 + 3;
 	assertEqual(_sum, 5);
-}, "test_sum");
+});
 
 // Add TestCase to TestSuite
 suite.addTestCase(test_sum);
