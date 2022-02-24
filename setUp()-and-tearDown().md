@@ -29,3 +29,7 @@ test_example.tearDown(function() {
 ```
 
 In the example above, we're able to add instructions to this <samp>TestCase.setUp()</samp> and <samp>TestCase.tearDown()</samp> functions. These functions are very powerful. Notice in the example that we're able to define a variable to the <samp>TestCase</samp> in the <samp>setUp()</samp> function and be able to call upon it in the <samp>TestCase</samp> struct and <samp>tearDown</samp> function. Passing variables in this fashion applies the variables directly to the structure. This could possibly lead to you overwriting variables and breaking the objects. Be careful with these functions.
+
+## Parent Variable
+
+When a TestCase gets added to a TestSuite, or a TestSuite gets added to a TestRunner, it becomes a child of that object. That object can now be accessed through `parent`. This is useful for `setUp` and `tearDown` methods to access that object through the variable `parent`.
