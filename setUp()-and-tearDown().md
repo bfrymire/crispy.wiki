@@ -10,10 +10,10 @@ Provide a function to run during <samp>tearDown()</samp>. If anything other than
 
 ```js
 // Create TestCase
-test_example = new TestCase(function() {
+test_example = new TestCase("test_example", function() {
 	// The _number variable is defined in the setUp() function
-	self.assertEqual(_number, 24);
-}, "test_example");
+	assertEqual(_number, 24);
+});
 
 // Define setUp() function
 test_example.setUp(function() {
