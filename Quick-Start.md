@@ -7,6 +7,10 @@ The most basic elements that Crispy needs to function are a TestRunner, TestSuit
 1. Add TestCase to TestSuite
 1. Run TestRunner
 
+Create a new object that will be your test object to hold the Crispy tests.
+
+In the Create Event, add the following code:
+
 ```gml
 // Create TestRunner
 runner = new TestRunner("runner");
@@ -29,3 +33,5 @@ suite.addTestCase(test_sum);
 // Run TestRunner
 runner.run();
 ```
+
+This will create and run the tests. You'll see the outcome of the test in the GameMaker Output Window. The test object can be destroyed after you're done with it as long as the tests have been cleaned up successfully during their `tearDown` method if needed. Crispy is safe to be [Garbage Collected](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Garbage_Collection/Garbage_Collection.htm).
