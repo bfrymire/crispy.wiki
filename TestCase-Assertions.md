@@ -25,10 +25,10 @@
 <br>
 <samp><b>assertIsNotNoone(expr, [msg=undefined])</b></samp>
 <br>
-The keyword <samp>noone</samp> has a value of -4. Checks whether or not <samp>expr</samp> is -4 based on the function name.
+Checks whether or not <samp>expr</samp> is <samp>noone</samp> based on the function name.
 
 <samp><b>assertIsUndefined(expr, [msg=undefined])</b></samp>
 <br>
 <samp><b>assertIsNotUndefined(expr, [msg=undefined])</b></samp>
 <br>
-Checks whether or not <samp>expr</samp> is undefined based on the function name.
+Checks whether or not <samp>expr</samp> is <samp>undefined</samp> based on the function name.
