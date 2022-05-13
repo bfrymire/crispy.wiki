@@ -32,4 +32,4 @@ In the example above, we're able to add instructions to this <samp>TestCase.setU
 
 ## Parent Variable
 
-When a TestCase gets added to a TestSuite, or a TestSuite gets added to a TestRunner, it becomes a child of the class it's being added to. That parent class can now be accessed from the child through the `parent` variable. This in conjunction with the `setUp`, `tearDown`, and `onRun*` methods to access additional values the class is storing.
+When a TestCase gets added to a TestSuite, or a TestSuite gets added to a TestRunner, it becomes a child of the class it's being added to. That parent class can now be accessed from the child through the `parent` variable. This in conjunction with the `setUp`, `tearDown`, and `onRun*` methods gives access to additional values the parent class is storing.
