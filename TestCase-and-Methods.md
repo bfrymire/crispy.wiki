@@ -1,0 +1,114 @@
+A `TestCase()` is used to contain the test and the outcome log of the test.
+
+## `TestCase(name, func, [struct])`
+
+| Argument | Type | Description |
+| name | String | Unique String to name the test |
+| func | Method | Function that runs the test assertion |
+| [struct] | Struct | Struct to be passed into `crispyStructUnpack()` |
+
+Creates a Test case object to run assertions.
+
+# Methods
+
+## `.createTestMethod(func)`
+
+| Argument | Type | Description |
+| func | Method | Function that runs the test assertion |
+
+Simply turn the passed function into a method variable used for the test.
+
+## `.addLog(func)`
+
+| Argument | Type | Description |
+| log | Struct | Log to add to logs |
+
+Adds a Log to the array of logs.
+
+## `.clearLogs(func)`
+
+| Argument | Type | Description |
+| None |||
+
+Clears array of Logs
+
+# Assertion Methods
+
+Assertion methods are meant to be ran from within the `test` method that gets passed to `TestCase()` as the `func` argument.
+
+Each time an assertion method is called for a `TestCase`, a new `crispyLog` is created to record the outcome of the `test` method.
+
+While it is possible to use multiple assertion calls for a single `TestCase`, it is best practice to limit one assertion per `TestCase`.
+
+## `.assertEqual(first, second, [message])`
+
+| Argument | Type | Description |
+| first | Any | First value for assertion |
+| second | Any | Second value for assertion |
+| [message] | String | Custom helper text to write to the log on failure |
+
+Tests that `first` and `second` are equal.
+
+If `first` and `second` are not the same data type, the assertion will fail. A message will be added to the log stating the issue.
+
+**Example:**
+
+```gml
+new TestCase("test_example", function() {
+    var _min = min(50, 5, 10);
+    assertEqual(5, _min, "Expected the minimum to be 5.");
+});
+```
+
+## `.assertNotEqual(first, second, [message])`
+
+| Argument | Type | Description |
+| first | Any | First value for assertion |
+| second | Any | Second value for assertion |
+| [message] | String | Custom helper text to write to the log on failure |
+
+Tests that `first` and `second` are not equal.
+
+**Example:**
+
+```gml
+new TestCase("test_example", function() {
+    assertEqual(10, "apple", "Expected 10 not to be equal to \"apple\".");
+});
+```
+
+## `.assertTrue(expression, [message])`
+
+| Argument | Type | Description |
+| expression | Any | Expression to check |
+| [message] | String | Custom helper text to write to the log on failure |
+
+Test whether the provided `expression` is true.
+
+The function will first try and coerce the `expression` data type to a boolean. If the data type is unable to be successfully coerced to a boolean, the test fails. A message will be added to the log stating the issue.
+
+**Example:**
+
+```gml
+new TestCase("test_example", function() {
+    assertTrue(10 > 2, "Expected 10 > 2 to be true.");
+});
+```
+
+## `.assertFalse(expression, [message])`
+
+| Argument | Type | Description |
+| expression | Any | Expression to check |
+| [message] | String | Custom helper text to write to the log on failure |
+
+Test whether the provided `expression` is false.
+
+The function will first try and coerce the `expression` data type to a boolean. If the data type is unable to be successfully coerced to a boolean, the test fails. A message will be added to the log stating the issue.
+
+**Example:**
+
+```gml
+new TestCase("test_example", function() {
+    assertFalse(10 == 3, "Expected 10 == 3 to be false.");
+});
+```
