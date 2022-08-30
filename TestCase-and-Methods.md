@@ -14,6 +14,7 @@ Creates a Test case object to run assertions.
 ## `.createTestMethod(func)`
 
 | Argument | Type | Description |
+| -- | -- | -- |
 | func | Method | Function that runs the test assertion |
 
 Simply turn the passed function into a method variable used for the test.
@@ -28,6 +29,7 @@ Adds a Log to the array of logs.
 ## `.clearLogs(func)`
 
 | Argument | Type | Description |
+| -- | -- | -- |
 | None |||
 
 Clears array of Logs
@@ -43,6 +45,7 @@ While it is possible to use multiple assertion calls for a single `TestCase`, it
 ## `.assertEqual(first, second, [message])`
 
 | Argument | Type | Description |
+| -- | -- | -- |
 | first | Any | First value for assertion |
 | second | Any | Second value for assertion |
 | [message] | String | Custom helper text to write to the log on failure |
@@ -63,6 +66,7 @@ new TestCase("test_example", function() {
 ## `.assertNotEqual(first, second, [message])`
 
 | Argument | Type | Description |
+| -- | -- | -- |
 | first | Any | First value for assertion |
 | second | Any | Second value for assertion |
 | [message] | String | Custom helper text to write to the log on failure |
@@ -80,6 +84,7 @@ new TestCase("test_example", function() {
 ## `.assertTrue(expression, [message])`
 
 | Argument | Type | Description |
+| -- | -- | -- |
 | expression | Any | Expression to check |
 | [message] | String | Custom helper text to write to the log on failure |
 
@@ -98,6 +103,7 @@ new TestCase("test_example", function() {
 ## `.assertFalse(expression, [message])`
 
 | Argument | Type | Description |
+| -- | -- | -- |
 | expression | Any | Expression to check |
 | [message] | String | Custom helper text to write to the log on failure |
 
