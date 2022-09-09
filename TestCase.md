@@ -155,7 +155,7 @@ new TestCase("test_example", function() {
 
 ### .assertIsNoone(expression, [message])
 
-Test whether the provided `expression` is `noone`.
+Test whether the provided `expression` is noone.
 
 **Returns:** N/A
 
