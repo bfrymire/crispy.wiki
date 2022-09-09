@@ -1,6 +1,6 @@
 A `TestCase()` is used to contain the test and the outcome log of the test.
 
-## `TestCase(name, func, [struct])`
+# TestCase(name, func, [struct])
 
 | Argument | Type | Description |
 | -- | -- | -- |
@@ -10,9 +10,11 @@ A `TestCase()` is used to contain the test and the outcome log of the test.
 
 Creates a Test case object to run assertions.
 
+<br>
+
 # Methods
 
-## `.createTestMethod(func)`
+### .createTestMethod(func)
 
 | Argument | Type | Description |
 | -- | -- | -- |
@@ -20,20 +22,27 @@ Creates a Test case object to run assertions.
 
 Simply turn the passed function into a method variable used for the test.
 
-## `.addLog(func)`
+<br>
+
+### .addLog(func)
 
 | Argument | Type | Description |
+| -- | -- | -- |
 | log | Struct | Log to add to logs |
 
 Adds a Log to the array of logs.
 
-## `.clearLogs(func)`
+<br>
+
+### .clearLogs(func)
 
 | Argument | Type | Description |
 | -- | -- | -- |
 | None |||
 
 Clears array of Logs
+
+<br>
 
 # Assertion Methods
 
@@ -43,7 +52,9 @@ Each time an assertion method is called for a `TestCase`, a new `crispyLog` is c
 
 While it is possible to use multiple assertion calls for a single `TestCase`, it is best practice to limit one assertion per `TestCase`.
 
-## `.assertEqual(first, second, [message])`
+<br>
+
+### .assertEqual(first, second, [message])
 
 | Argument | Type | Description |
 | -- | -- | -- |
@@ -64,7 +75,9 @@ new TestCase("test_example", function() {
 });
 ```
 
-## `.assertNotEqual(first, second, [message])`
+<br>
+
+### .assertNotEqual(first, second, [message])
 
 | Argument | Type | Description |
 | -- | -- | -- |
@@ -82,7 +95,9 @@ new TestCase("test_example", function() {
 });
 ```
 
-## `.assertTrue(expression, [message])`
+<br>
+
+### .assertTrue(expression, [message])
 
 | Argument | Type | Description |
 | -- | -- | -- |
@@ -101,7 +116,9 @@ new TestCase("test_example", function() {
 });
 ```
 
-## `.assertFalse(expression, [message])`
+<br>
+
+### .assertFalse(expression, [message])
 
 | Argument | Type | Description |
 | -- | -- | -- |
