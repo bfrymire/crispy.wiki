@@ -1,5 +1,3 @@
-# Setting Up
-
 ## Installation
 
 1. [Download the **.yymps** file](https://github.com/bfrymire/crispy/releases/latest)
