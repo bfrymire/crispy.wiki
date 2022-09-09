@@ -171,3 +171,27 @@ new TestCase("test_global_surface_is_noone", function() {
     assertIsNoone(global.surf, "Expected global.surf to be noone.");
 });
 ```
+
+<br>
+
+### .assertIsNotNoone(expression, [message])
+
+Test whether the provided `expression` is not noone.
+
+**Returns:** N/A
+
+| Argument | Type | Description |
+| -- | -- | -- |
+| expression | Any | Expression to check |
+| [message] | String | Custom helper text to write to the log on failure |
+
+**Example:**
+
+```gml
+new TestCase("test_potion_is_not_near_after_consuming", function() {
+    var _player = parent.player;
+    var _potion = parent.potion;
+    _player.consume(_potion);
+    assertIsNoone(instance_nearest(_player.x, _player.y, obj_potion_health), "Expected instance_nearest obj_potion_health to be noone after consuming.");
+});
+```
