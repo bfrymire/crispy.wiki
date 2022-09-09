@@ -12,7 +12,7 @@ A `TestCase()` is used to contain the test and the outcome log of the test.
 
 <br>
 
-# Methods
+## Methods
 
 ### .createTestMethod(func)
 
@@ -50,7 +50,7 @@ Clears array of Logs.
 
 <br>
 
-# Assertion Methods
+## Assertion Methods
 
 Assertion methods are meant to be ran from within the `test` method that gets passed to `TestCase()` as the `func` argument.
 
