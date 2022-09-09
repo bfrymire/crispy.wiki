@@ -5,6 +5,5 @@
 * [TestCase and Methods](https://github.com/bfrymire/crispy/wiki/TestCase-and-Methods)
   * [Methods](https://github.com/bfrymire/crispy/wiki/TestCase-and-Methods#methods)
   * [Assertion Methods](https://github.com/bfrymire/crispy/wiki/TestCase-and-Methods#assertion-methods)
-* [TestCase Assertions](https://github.com/bfrymire/crispy/wiki/TestCase-Assertions)
 * [setUp() and tearDown()](https://github.com/bfrymire/crispy/wiki/setUp()-and-tearDown())
 * [Discoverable Tests](https://github.com/bfrymire/crispy/wiki/Discoverable-Tests)
