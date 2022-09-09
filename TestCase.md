@@ -58,7 +58,7 @@ While it is possible to use multiple assertion calls for a single `TestCase`, it
 
 Tests that `first` and `second` are equal.
 
-If `first` and `second` are not the same data type, the assertion will fail. A message will be added to the log stating the issue.
+If `first` and `second` are not the same data type, the assertion fails and logs a message.
 
 | Argument | Type | Description |
 | -- | -- | -- |
@@ -101,7 +101,7 @@ new TestCase("test_example", function() {
 
 Test whether the provided `expression` is true.
 
-The function will first try and coerce the `expression` data type to a boolean. If the data type is unable to be successfully coerced to a boolean, the test fails. A message will be added to the log stating the issue.
+The function will first try and coerce the `expression` data type to a boolean. If the data type is unable to be successfully coerced to a boolean, the test fails and logs a message.
 
 | Argument | Type | Description |
 | -- | -- | -- |
@@ -122,7 +122,7 @@ new TestCase("test_example", function() {
 
 Test whether the provided `expression` is false.
 
-The function will first try and coerce the `expression` data type to a boolean. If the data type is unable to be successfully coerced to a boolean, the test fails. A message will be added to the log stating the issue.
+The function will first try and coerce the `expression` data type to a boolean. If the data type is unable to be successfully coerced to a boolean, the test fails and logs a message.
 
 | Argument | Type | Description |
 | -- | -- | -- |
