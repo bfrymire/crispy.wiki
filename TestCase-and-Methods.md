@@ -16,31 +16,31 @@ Creates a Test case object to run assertions.
 
 ### .createTestMethod(func)
 
+Simply turn the passed function into a method variable used for the test.
+
 | Argument | Type | Description |
 | -- | -- | -- |
 | func | Method | Function that runs the test assertion |
-
-Simply turn the passed function into a method variable used for the test.
 
 <br>
 
 ### .addLog(func)
 
+Adds a Log to the array of logs.
+
 | Argument | Type | Description |
 | -- | -- | -- |
 | log | Struct | Log to add to logs |
-
-Adds a Log to the array of logs.
 
 <br>
 
 ### .clearLogs(func)
 
+Clears array of Logs.
+
 | Argument | Type | Description |
 | -- | -- | -- |
 | None |||
-
-Clears array of Logs
 
 <br>
 
@@ -56,15 +56,15 @@ While it is possible to use multiple assertion calls for a single `TestCase`, it
 
 ### .assertEqual(first, second, [message])
 
+Tests that `first` and `second` are equal.
+
+If `first` and `second` are not the same data type, the assertion will fail. A message will be added to the log stating the issue.
+
 | Argument | Type | Description |
 | -- | -- | -- |
 | first | Any | First value for assertion |
 | second | Any | Second value for assertion |
 | [message] | String | Custom helper text to write to the log on failure |
-
-Tests that `first` and `second` are equal.
-
-If `first` and `second` are not the same data type, the assertion will fail. A message will be added to the log stating the issue.
 
 **Example:**
 
@@ -79,13 +79,13 @@ new TestCase("test_example", function() {
 
 ### .assertNotEqual(first, second, [message])
 
+Tests that `first` and `second` are not equal.
+
 | Argument | Type | Description |
 | -- | -- | -- |
 | first | Any | First value for assertion |
 | second | Any | Second value for assertion |
 | [message] | String | Custom helper text to write to the log on failure |
-
-Tests that `first` and `second` are not equal.
 
 **Example:**
 
@@ -99,14 +99,14 @@ new TestCase("test_example", function() {
 
 ### .assertTrue(expression, [message])
 
+Test whether the provided `expression` is true.
+
+The function will first try and coerce the `expression` data type to a boolean. If the data type is unable to be successfully coerced to a boolean, the test fails. A message will be added to the log stating the issue.
+
 | Argument | Type | Description |
 | -- | -- | -- |
 | expression | Any | Expression to check |
 | [message] | String | Custom helper text to write to the log on failure |
-
-Test whether the provided `expression` is true.
-
-The function will first try and coerce the `expression` data type to a boolean. If the data type is unable to be successfully coerced to a boolean, the test fails. A message will be added to the log stating the issue.
 
 **Example:**
 
@@ -120,14 +120,14 @@ new TestCase("test_example", function() {
 
 ### .assertFalse(expression, [message])
 
+Test whether the provided `expression` is false.
+
+The function will first try and coerce the `expression` data type to a boolean. If the data type is unable to be successfully coerced to a boolean, the test fails. A message will be added to the log stating the issue.
+
 | Argument | Type | Description |
 | -- | -- | -- |
 | expression | Any | Expression to check |
 | [message] | String | Custom helper text to write to the log on failure |
-
-Test whether the provided `expression` is false.
-
-The function will first try and coerce the `expression` data type to a boolean. If the data type is unable to be successfully coerced to a boolean, the test fails. A message will be added to the log stating the issue.
 
 **Example:**
 
