@@ -1,5 +1,15 @@
 # Setting Up
 
+## Installation
+
+1. [Download the **.yymps** file](https://github.com/bfrymire/crispy/releases/latest)
+1. Import the **.yymps** file into your project from the top menu
+    * Tools **>** Import Local Package
+
+You can also drop the **.yymps** file downloaded from the [Releases](https://github.com/bfrymire/crispy/releases/latest) tab directly onto your GMS IDE and follow the prompts.
+
+## Getting Started
+
 The most basic elements that Crispy needs to function are a TestRunner, TestSuite, and TestCase.
 
 1. Create TestRunner
@@ -38,7 +48,7 @@ runner.run();
 
 This will create and run the tests. You'll see the outcome of the test in the GameMaker Output Window. The test object can be destroyed after you're done with it as long as the tests have been cleaned up successfully during their `tearDown` method if needed. Crispy is safe to be [Garbage Collected](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Garbage_Collection/Garbage_Collection.htm).
 
-# Example in Production
+## Example in Production
 
 [Animation Flags](https://github.com/bfrymire/gml-animation-flags), a sister library, uses Crispy to build tests. The code for the tests are in a similar structure as above, but leverages the [Discoverable Tests](https://github.com/bfrymire/crispy/wiki/Discoverable-Tests) feature to find the test case functions that are organized in a separate script.
 
