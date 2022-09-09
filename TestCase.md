@@ -24,7 +24,7 @@ Simply turn the passed function into a method variable used for the test.
 
 <br>
 
-### .addLog(func)
+### .addLog(log)
 
 Adds a Log to the array of logs.
 
@@ -34,7 +34,7 @@ Adds a Log to the array of logs.
 
 <br>
 
-### .clearLogs(func)
+### .clearLogs()
 
 Clears array of Logs.
 
