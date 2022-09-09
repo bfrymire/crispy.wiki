@@ -18,6 +18,8 @@ A `TestCase()` is used to contain the test and the outcome log of the test.
 
 Simply turn the passed function into a method variable used for the test.
 
+**Returns:** N/A
+
 | Argument | Type | Description |
 | -- | -- | -- |
 | func | Function | Function that runs the test assertion |
@@ -28,6 +30,8 @@ Simply turn the passed function into a method variable used for the test.
 
 Adds a Log to the array of logs.
 
+**Returns:** N/A
+
 | Argument | Type | Description |
 | -- | -- | -- |
 | log | Struct | Log to add to logs |
@@ -37,6 +41,8 @@ Adds a Log to the array of logs.
 ### .clearLogs()
 
 Clears array of Logs.
+
+**Returns:** N/A
 
 | Argument | Type | Description |
 | -- | -- | -- |
@@ -60,6 +66,8 @@ Tests that `first` and `second` are equal.
 
 If `first` and `second` are not the same data type, the assertion fails and logs a message.
 
+**Returns:** N/A
+
 | Argument | Type | Description |
 | -- | -- | -- |
 | first | Any | First value for assertion |
@@ -80,6 +88,8 @@ new TestCase("test_example", function() {
 ### .assertNotEqual(first, second, [message])
 
 Tests that `first` and `second` are not equal.
+
+**Returns:** N/A
 
 | Argument | Type | Description |
 | -- | -- | -- |
@@ -103,6 +113,8 @@ Test whether the provided `expression` is true.
 
 The function will first try and coerce the `expression` data type to a boolean. If the data type is unable to be successfully coerced to a boolean, the test fails and logs a message.
 
+**Returns:** N/A
+
 | Argument | Type | Description |
 | -- | -- | -- |
 | expression | Any | Expression to check |
@@ -124,6 +136,8 @@ Test whether the provided `expression` is false.
 
 The function will first try and coerce the `expression` data type to a boolean. If the data type is unable to be successfully coerced to a boolean, the test fails and logs a message.
 
+**Returns:** N/A
+
 | Argument | Type | Description |
 | -- | -- | -- |
 | expression | Any | Expression to check |
@@ -134,5 +148,26 @@ The function will first try and coerce the `expression` data type to a boolean. 
 ```gml
 new TestCase("test_example", function() {
     assertFalse(10 == 3, "Expected 10 == 3 to be false.");
+});
+```
+
+<br>
+
+### .assertIsNoone(expression, [message])
+
+Test whether the provided `expression` is `noone`.
+
+**Returns:** N/A
+
+| Argument | Type | Description |
+| -- | -- | -- |
+| expression | Any | Expression to check |
+| [message] | String | Custom helper text to write to the log on failure |
+
+**Example:**
+
+```gml
+new TestCase("test_global_surface_is_noone", function() {
+    assertIsNoone(global.surf, "Expected global.surf to be noone.");
 });
 ```
