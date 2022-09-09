@@ -1,6 +1,7 @@
 * [Home](https://github.com/bfrymire/crispy/wiki)
 * [Quick Start](https://github.com/bfrymire/crispy/wiki/Quick-Start)
-  * [Setting Up](https://github.com/bfrymire/crispy/wiki/Quick-Start#setting-up)
+  * [Installation](https://github.com/bfrymire/crispy/wiki/Quick-Start#installation)
+  * [Getting Started](https://github.com/bfrymire/crispy/wiki/Quick-Start#getting-started)
   * [Example in Production](https://github.com/bfrymire/crispy/wiki/Quick-Start#example-in-production)
 * [TestCase and Methods](https://github.com/bfrymire/crispy/wiki/TestCase)
   * [Methods](https://github.com/bfrymire/crispy/wiki/TestCase-and-Methods#methods)
