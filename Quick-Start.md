@@ -33,8 +33,8 @@ runner.addTestSuite(suite);
 
 // Create TestCase
 test_sum = new TestCase("test_sum", function() {
-	var _sum = 2 + 3;
-	assertEqual(_sum, 5);
+    var _sum = 2 + 3;
+    assertEqual(_sum, 5);
 });
 
 // Add TestCase to TestSuite
