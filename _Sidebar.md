@@ -2,7 +2,7 @@
 * [Quick Start](https://github.com/bfrymire/crispy/wiki/Quick-Start)
   * [Setting Up](https://github.com/bfrymire/crispy/wiki/Quick-Start#setting-up)
   * [Example in Production](https://github.com/bfrymire/crispy/wiki/Quick-Start#example-in-production)
-* [TestCase and Methods](https://github.com/bfrymire/crispy/wiki/TestCase-and-Methods)
+* [TestCase and Methods](https://github.com/bfrymire/crispy/wiki/TestCase)
   * [Methods](https://github.com/bfrymire/crispy/wiki/TestCase-and-Methods#methods)
   * [Assertion Methods](https://github.com/bfrymire/crispy/wiki/TestCase-and-Methods#assertion-methods)
 * [setUp() and tearDown()](https://github.com/bfrymire/crispy/wiki/setUp()-and-tearDown())
