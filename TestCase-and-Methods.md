@@ -7,7 +7,7 @@ A `TestCase()` is used to contain the test and the outcome log of the test.
 | Argument | Type | Description |
 | -- | -- | -- |
 | name | String | Unique String to name the test |
-| func | Method | Function that runs the test assertion |
+| func | Function | Function that runs the test assertion |
 | [struct] | Struct | Struct to be passed into `crispyStructUnpack()` |
 
 <br>
@@ -20,7 +20,7 @@ Simply turn the passed function into a method variable used for the test.
 
 | Argument | Type | Description |
 | -- | -- | -- |
-| func | Method | Function that runs the test assertion |
+| func | Function | Function that runs the test assertion |
 
 <br>
 
