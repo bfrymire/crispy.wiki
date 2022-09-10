@@ -16,7 +16,7 @@ A `TestCase()` is used to contain the test and the outcome log of the test.
 
 ### .createTestMethod(func)
 
-Simply turn the passed function into a method variable used for the test.
+Turns the passed function into a method variable used for the test.
 
 **Returns:** N/A
 
