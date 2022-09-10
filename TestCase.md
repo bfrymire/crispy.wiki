@@ -66,6 +66,15 @@ Tests that `first` and `second` are equal.
 
 If `first` and `second` are not the same data type, the assertion fails and logs a message.
 
+**Note:** This method may not work as expected for some data types because it compares if the direct values are equal. In GameMaker, the contents of data types such as arrays or structs cannot be compared using equals _(==)_. This can be tested on your own by running the following:
+
+```gml
+show_debug_message("Equal arrays: " + ([] == [] ? "true" : "false"));
+show_debug_message("Equal structs: " + ({} == {} ? "true" : "false"));
+```
+
+However, [array_equals()](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Variable_Functions/array_equals.htm) is a built-in function in GameMaker that can compare arrays. At this point, using [assertTrue](https://github.com/bfrymire/crispy/wiki/TestCase#asserttrueexpression-message) or [assertFalse](https://github.com/bfrymire/crispy/wiki/TestCase#assertfalseexpression-message) would be a better assertion method to use for your `TestCase`.
+
 **Returns:** N/A
 
 | Argument | Type | Description |
@@ -88,6 +97,8 @@ new TestCase("test_example", function() {
 ### .assertNotEqual(first, second, [message])
 
 Tests that `first` and `second` are not equal.
+
+**Note:** See the note above in [assertEqual](https://github.com/bfrymire/crispy/wiki/TestCase#assertequalfirst-second-message).
 
 **Returns:** N/A
 
