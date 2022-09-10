@@ -1,6 +1,6 @@
 # TestCase(name, func, [struct])
 
-Creates a Test case object to run assertions.
+Creates a Test case struct to run assertions.
 
 A `TestCase()` is used to contain the test and the outcome log of the test.
 
@@ -69,8 +69,8 @@ If `first` and `second` are not the same data type, the assertion fails and logs
 **Note:** This method may not work as expected for some data types because it compares if the direct values are equal. In GameMaker, the contents of data types such as arrays or structs cannot be compared using equals _(==)_. This can be tested on your own by running the following:
 
 ```gml
-show_debug_message("Equal arrays: " + ([] == [] ? "true" : "false"));
-show_debug_message("Equal structs: " + ({} == {} ? "true" : "false"));
+show_message("Equal arrays: " + ([] == [] ? "true" : "false"));
+show_message("Equal structs: " + ({} == {} ? "true" : "false"));
 ```
 
 However, [array_equals()](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Variable_Functions/array_equals.htm) is a built-in function in GameMaker that can compare arrays. At this point, using [assertTrue](https://github.com/bfrymire/crispy/wiki/TestCase#asserttrueexpression-message) or [assertFalse](https://github.com/bfrymire/crispy/wiki/TestCase#assertfalseexpression-message) would be a better assertion method to use for your `TestCase`.
