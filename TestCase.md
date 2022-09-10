@@ -73,7 +73,7 @@ show_message("Equal arrays: " + ([] == [] ? "true" : "false"));
 show_message("Equal structs: " + ({} == {} ? "true" : "false"));
 ```
 
-However, [array_equals()](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Variable_Functions/array_equals.htm) is a built-in function in GameMaker that can compare arrays. At this point, using [assertTrue](https://github.com/bfrymire/crispy/wiki/TestCase#asserttrueexpression-message) or [assertFalse](https://github.com/bfrymire/crispy/wiki/TestCase#assertfalseexpression-message) would be a better assertion method to use for your `TestCase`.
+However, [array_equals()](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Variable_Functions/array_equals.htm) is a built-in function in GameMaker that can compare arrays. At this point, using [assertTrue](#asserttrueexpression-message) or [assertFalse](#assertfalseexpression-message) would be a better assertion method to use for your `TestCase`.
 
 **Returns:** N/A
 
@@ -98,7 +98,7 @@ new TestCase("test_example", function() {
 
 Tests that `first` and `second` are not equal.
 
-**Note:** See the note above in [assertEqual](https://github.com/bfrymire/crispy/wiki/TestCase#assertequalfirst-second-message).
+**Note:** See the note above in [assertEqual](#assertequalfirst-second-message).
 
 **Returns:** N/A
 
