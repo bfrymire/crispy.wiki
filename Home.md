@@ -4,7 +4,7 @@ I first became interested in the idea of creating a unit testing library for Gam
 
 ## What is Unit Testing?
 
-Unit testing is running tests on the smallest possible component of code. It's important that you organize and access your code in a way that makes testing easier.
+Unit testing is running tests on the smallest possible component of code.
 
 ## Why implement Crispy into your project?
 
