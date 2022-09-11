@@ -8,3 +8,4 @@
   * [Assertion Methods](https://github.com/bfrymire/crispy/wiki/TestCase#assertion-methods)
 * [setUp() and tearDown()](https://github.com/bfrymire/crispy/wiki/setUp()-and-tearDown())
 * [Discoverable Tests](https://github.com/bfrymire/crispy/wiki/Discoverable-Tests)
+* [Extending Crispy](https://github.com/bfrymire/crispy/wiki/Extending-Crispy)
