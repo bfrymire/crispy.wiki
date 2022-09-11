@@ -9,3 +9,5 @@ Unit testing is running tests on the smallest possible component of code.
 ## Why implement Crispy into your project?
 
 Unit tests help future proof your code. While developing a new feature, you might accidentally and unknowingly break another feature in your project. Crispy can run your tests each time your game is ran and catch these errors for you before making it into production code.
+
+Even adding a small number of unit tests to your project can go a long way!
