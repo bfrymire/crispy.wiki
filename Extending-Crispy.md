@@ -18,6 +18,7 @@ However, this can be easily extended by writing your own functions that handle t
 Here is a little bit of code I use on my own projects. If there happens to be any tests that fail, a debug message will pop up showing the names of the tests that failed.
 
 ```gml
+runner = new TestRunner("runner");
 runner.tearDown(function() {
     // Tests are loud on failure, silent on pass
     var _failed_tests = 0;
