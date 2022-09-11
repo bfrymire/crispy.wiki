@@ -1,0 +1,44 @@
+## Configuring TestRunner Output
+
+`TestRunner.output()` takes one argument that is a string.
+
+By default, the `output()` just passes the `_input` to a `show_debug_message()` function.
+
+```gml
+runner = new TestRunner("runner");
+runner.output(function(_input) {
+    show_debug_message(_input); // Default
+});
+```
+
+However, this can be easily extended by writing your own functions that handle the string. You could have the `_input` text written to an external file.
+
+## Quiet on Success, Loud on Failure
+
+Here is a little bit of code I use on my own projects. If there happens to be any tests that fail, a debug message will pop up showing the names of the tests that failed.
+
+```gml
+runner.tearDown(function() {
+    // Tests are loud on failure, silent on pass
+    var _failed_tests = 0;
+    var _failed_test_names = "";
+    var _len = array_length(logs);
+    var i = 0;
+    repeat (_len) {
+        var _log = logs[i];
+        if !_log.pass {
+            _failed_tests++;
+            _failed_test_names += _log.name;
+            if i != _len - 1 {
+                _failed_test_names += "\n";
+            }
+        }
+        i++;
+    }
+    if _failed_tests {
+        var _text = "Number of Failed tests: " + string(_failed_tests) + "\n\nTest Names:\n" + _failed_test_names;
+        show_debug_message("\n\n" + _text);
+        show_message(_text);
+    }
+});
+```
