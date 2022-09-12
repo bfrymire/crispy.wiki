@@ -1,14 +1,14 @@
 ## Installation
 
-1. [Download the **.yymps** file](https://github.com/bfrymire/crispy/releases/latest)
+1. [Download the **.yymps** file](../../releases/latest)
 1. Import the **.yymps** file into your project from the top menu
     * Tools **>** Import Local Package
 
-You can also drop the **.yymps** file downloaded from the [Releases](https://github.com/bfrymire/crispy/releases/latest) tab directly onto your GMS IDE and follow the prompts.
+You can also drop the **.yymps** file downloaded from the [Releases](../../releases/latest) tab directly onto your GameMaker IDE and follow the prompts to import the entire Crispy Group.
 
 ## Getting Started
 
-The most basic elements that Crispy needs to function are a TestRunner, TestSuite, and TestCase.
+The most basic elements that Crispy needs to function are a TestRunner, TestSuite, and [TestCase](../TestCase).
 
 1. Create TestRunner
 1. Create TestSuite
@@ -48,7 +48,7 @@ This will create and run the tests. You'll see the outcome of the test in the Ga
 
 ## Example in Production
 
-[Animation Flags](https://github.com/bfrymire/gml-animation-flags), a sister library, uses Crispy to build tests. The code for the tests are in a similar structure as above, but leverages the [Discoverable Tests](https://github.com/bfrymire/crispy/wiki/Discoverable-Tests) feature to find the test case functions that are organized in a separate script.
+[Animation Flags](https://github.com/bfrymire/gml-animation-flags), a sister library, uses Crispy to build tests. The code for the tests are in a similar structure as above, but leverages the [Discoverable Tests](../Discoverable-Tests) feature to find the test case functions that are organized in a separate script.
 
 Here is the [test object](https://github.com/bfrymire/gml-animation-flags/blob/master/objects/obj_test/Create_0.gml) that sets up the runner, suites, and discovers the tests.
 
