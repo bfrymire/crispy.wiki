@@ -15,7 +15,7 @@ However, this can be extended by writing your own functions that handle the stri
 
 ## Quiet on Success, Verbose on Failure
 
-Here is a little bit of code I use on my own projects. If there happens to be any tests that fail, a debug message will pop up showing the names of the tests that failed.
+Here is a little bit of code I use on my own projects. If there happens to be any tests that fail, a message will pop up on the screen showing the names of the tests that failed.
 
 ```gml
 runner = new TestRunner("runner");
