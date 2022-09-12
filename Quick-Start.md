@@ -1,6 +1,6 @@
 ## Installation
 
-1. [Download the **.yymps** file](../../releases/latest)
+1. [Download the **.yymps** file](../releases/latest)
 1. Import the **.yymps** file into your project from the top menu
     * Tools **>** Import Local Package
 
