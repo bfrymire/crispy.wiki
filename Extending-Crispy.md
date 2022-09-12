@@ -2,7 +2,7 @@
 
 `TestRunner.output()` takes one argument that is a string.
 
-By default, the `output()` just passes the `_input` to a `show_debug_message()` function.
+By default, `output()` passes the `_input` to `show_debug_message()`, which gets displayed to the [Output Window](https://manual.yoyogames.com/Introduction/The_Output_Window.htm).
 
 ```gml
 runner = new TestRunner("runner");
@@ -11,16 +11,16 @@ runner.output(function(_input) {
 });
 ```
 
-However, this can be easily extended by writing your own functions that handle the string. You could have the `_input` text written to an external file.
+However, this can be extended by writing your own functions that handle the string. You could have the `_input` text written to an external file.
 
-## Quiet on Success, Loud on Failure
+## Quiet on Success, Verbose on Failure
 
 Here is a little bit of code I use on my own projects. If there happens to be any tests that fail, a debug message will pop up showing the names of the tests that failed.
 
 ```gml
 runner = new TestRunner("runner");
 runner.tearDown(function() {
-    // Tests are loud on failure, silent on pass
+    // Quiet on success, verbose on failure
     var _failed_tests = 0;
     var _failed_test_names = "";
     var _len = array_length(logs);
