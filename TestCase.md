@@ -1,8 +1,6 @@
 # TestCase(name, func, [struct])
 
-Creates a Test case struct to run assertions.
-
-A `TestCase()` is used to contain the test and the outcome log of the test.
+`TestCase()` is a constructor that creates a container for test and a log of the test outcome.
 
 | Argument | Type | Description |
 | -- | -- | -- |
