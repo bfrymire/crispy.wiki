@@ -202,3 +202,68 @@ new TestCase("test_application_surface_is_not_noone", function() {
 });
 ```
 
+<br>
+
+### .assertIsUndefined(expression, [message])
+
+Test whether the provided `expression` is undefined.
+
+**Returns:** N/A
+
+| Argument | Type | Description |
+| -- | -- | -- |
+| expression | Any | Expression to check |
+| [message] | String | Custom helper text to write to the log on failure |
+
+**Example:**
+
+```gml
+new TestCase("test_player_variable_does_not_exist", function() {
+    var _player = parent.player;
+    assertIsUndefined(variable_instance_get(_player, "variable_does_not_exist"), "Expected \"player.variable_does_not_exist\" variable to return undefined by not existing.");
+});
+```
+
+<br>
+
+### .assertIsNotUndefined(expression, [message])
+
+Test whether the provided `expression` is not undefined.
+
+**Returns:** N/A
+
+| Argument | Type | Description |
+| -- | -- | -- |
+| expression | Any | Expression to check |
+| [message] | String | Custom helper text to write to the log on failure |
+
+**Example:**
+
+```gml
+new TestCase("test_player_name_is_not_undefined", function() {
+    var _player = parent.player;
+    assertIsNotUndefined(_player.name, "Expected \"player.name\" variable to not be undefined.");
+});
+```
+
+<br>
+
+### .assertRaises(function, [message])
+
+Test whether the provided `function` raises a `throw` error message when ran.
+
+**Returns:** N/A
+
+| Argument | Type | Description |
+| -- | -- | -- |
+| function | Function | Function to run |
+| [message] | String | Custom helper text to write to the log on failure |
+
+**Example:**
+
+```gml
+new TestCase("test_player_set_name_when_passing_real_number_raises_error", function() {
+    var _player = parent.player;
+    assertRaises();
+});
+```
