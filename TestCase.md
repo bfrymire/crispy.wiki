@@ -1,6 +1,6 @@
 # TestCase(name, func, [struct])
 
-`TestCase()` is a constructor that creates a container for a test and a log of the test outcome.
+`TestCase()` is a constructor that creates a container for running a test and logs the outcome of the test.
 
 | Argument | Type | Description |
 | -- | -- | -- |
