@@ -197,10 +197,8 @@ Test whether the provided `expression` is not noone.
 **Example:**
 
 ```gml
-new TestCase("test_potion_is_not_near_after_consuming", function() {
-    var _player = parent.player;
-    var _potion = parent.potion;
-    _player.consume(_potion);
-    assertIsNoone(instance_nearest(_player.x, _player.y, obj_potion_health), "Expected instance_nearest obj_potion_health to be noone after consuming.");
+new TestCase("test_application_surface_is_not_noone", function() {
+    assertIsNotNoone(application_surface, "Expected application_surface to not be noone.");
 });
 ```
+
