@@ -7,11 +7,11 @@ By default, `output()` passes the `_input` to `show_debug_message()`, which gets
 ```gml
 runner = new TestRunner("runner");
 runner.output(function(_input) {
-    show_debug_message(_input); // Default
+    show_debug_message(_input); // Default functionality built into Crispy
 });
 ```
 
-However, this can be extended by writing your own functions that handle the string. You could have the `_input` text written to an external file.
+However, this can be extended by writing your own functions that handle the string being passed into `output()`. The string can even be written to an external file that logs everything `TestRunner` outputs.
 
 ## Quiet on Success, Verbose on Failure
 
@@ -38,7 +38,7 @@ runner.tearDown(function() {
     }
     if _failed_tests {
         var _text = "Number of Failed Tests: " + string(_failed_tests) + "\n\nTest Names:\n" + _failed_test_names;
-        show_debug_message("\n\n" + _text);
+        output(_text);
         show_message(_text);
     }
 });
@@ -46,3 +46,4 @@ runner.tearDown(function() {
 
 ## Creating Fixtures
 
+_to be continued..._
