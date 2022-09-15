@@ -250,7 +250,7 @@ new TestCase("test_player_name_is_not_undefined", function() {
 
 ### .assertRaises(function, [message])
 
-Test whether the provided `function` raises a `throw` error message when ran.
+Test whether the provided `function` raises a `throw()` error message when ran.
 
 **Returns:** N/A
 
