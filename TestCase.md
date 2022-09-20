@@ -252,18 +252,47 @@ new TestCase("test_player_name_is_not_undefined", function() {
 
 Test whether the provided `function` raises a `throw()` error message when ran.
 
+The test will fail if no error message is raised.
+
 **Returns:** N/A
 
 | Argument | Type | Description |
 | -- | -- | -- |
 | function | Function | Function to run |
-| [message] | String | Custom helper text to write to the log on failure |
+| [message] | String | Custom helper text to write to the log on failure when an error is raised |
 
 **Example:**
 
 ```gml
 new TestCase("test_player_set_name_when_passing_real_number_raises_error", function() {
-    var _player = parent.player;
-    assertRaises();
+    assertRaises(function() {
+        var _player = new Player(42);
+    }, "Expected error to raise when passing a number to Player name argument.");
+});
+```
+
+<br>
+
+### .assertRaiseErrorValue(function, value, [message])
+
+Test whether the `value` is equal to the error message that is raised when running the `function`.
+
+The test will fail if no error message is raised.
+
+**Returns:** N/A
+
+| Argument | Type | Description |
+| -- | -- | -- |
+| function | Function | Function to run |
+| value | String |  |
+| [message] | String | Custom helper text to write to the log on failure when an error is raised |
+
+**Example:**
+
+```gml
+new TestCase("test_player_set_name_when_passing_real_number_raise_error_value", function() {
+    assertRaises(function() {
+        var _player = new Player(42);
+    }, "Player \"name\" expected a string, received number.");
 });
 ```
