@@ -10,12 +10,12 @@ You can also drop the **.yymps** file downloaded from the [Releases](../releases
 
 The most basic elements that Crispy needs to function are a TestRunner, TestSuite, and [TestCase](./TestCase).
 
-1. Create TestRunner
-1. Create TestSuite
-1. Add TestSuite to TestRunner
-1. Create TestCase
-1. Add TestCase to TestSuite
-1. Run TestRunner
+1. Create `TestRunner`
+1. Create `TestSuite`
+1. Add `TestSuite` to `TestRunner`
+1. Create `TestCase`
+1. Add `TestCase` to `TestSuite`
+1. Run `TestRunner`
 
 Create a new object that will be your test object to hold the Crispy tests.
 
