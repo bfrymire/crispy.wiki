@@ -49,7 +49,7 @@ suite.setUp(function() {
 
 ### .tearDown([func])
 
-Event that runs once after all tests have ran. This event is meant to clean up any data structures or object instances that were previously set up in the `setUp()` event. If you do not clean up after persistent data structures or instances once you're done with them, they could possibly cause a memory leak during your game.
+Event that runs once after all tests have ran. This event is meant to clean up any data structures or instances that may have been previously created in the `setUp()` event. If you do not clean up after persistent data structures or instances once you're done with them, they could cause a memory leak during your game.
 
 The `tearDown()` event method can be overwritten by passing in a function as the optional `func` argument. If a function is passed to `tearDown()`, the function is bound to the `TestSuite()` and will be ran when calling `tearDown()` with no arguments through the `run()` event.
 
