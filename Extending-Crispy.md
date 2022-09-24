@@ -34,7 +34,7 @@ runner.tearDown(function() {
                 _failed_test_names += "\n";
             }
         }
-        i++;
+        ++i;
     }
     if _failed_tests {
         var _text = "Number of Failed Tests: " + string(_failed_tests) + "\n\nTest Names:\n" + _failed_test_names;
