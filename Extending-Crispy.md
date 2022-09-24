@@ -6,8 +6,8 @@ By default, `output()` passes the `_input` to `show_debug_message()`, which gets
 
 ```gml
 runner = new TestRunner("runner");
-runner.output(function(_input) {
-    show_debug_message(_input); // Default functionality built into Crispy
+runner.output(function(_input) { // Pass in a function to overwrite output method
+    show_debug_message(_input);  // Default functionality built into Crispy
 });
 ```
 
