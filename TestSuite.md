@@ -25,7 +25,7 @@ Adds `TestCase()` to array of tests. If the `test_case` instance is not that of 
 
 ### .setUp([func])
 
-Event that runs once before any test is ran. This event is meant to set up any variables, structs, or objects that the children tests can call upon during their test.
+Event that runs once before any test is ran. This event is meant to set up any variables, structs, or objects that any of the children tests can reference during their test.
 
 The `setUp()` event method can be overwritten by passing in a function as the optional `func` argument. If a function is passed to `setUp()`, the function is bound to the `TestSuite()` and will be ran when calling `setUp()` with no arguments through the `run()` event.
 
