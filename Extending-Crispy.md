@@ -2,7 +2,7 @@
 
 `TestRunner.output()` takes one argument that is either a string or a function.
 
-By default, `output()` passes the `_input` to `show_debug_message()`, which gets displayed to the [Output Window](https://manual.yoyogames.com/Introduction/The_Output_Window.htm).
+By default, `output()` passes the `_input` string to `show_debug_message()`, which gets displayed to the [Output Window](https://manual.yoyogames.com/Introduction/The_Output_Window.htm) using `show_debug_message()`.
 
 ```gml
 runner = new TestRunner("runner");
