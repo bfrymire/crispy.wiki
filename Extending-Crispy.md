@@ -9,6 +9,7 @@ runner = new TestRunner("runner");
 runner.output(function(_input) { // Pass a function to overwrite output method
     show_debug_message(_input);  // Default functionality built into Crispy
 });
+runner.output("This will be printed as a debug message.");
 ```
 
 However, this can be extended by writing your own functions that handle the string being passed into `output()`. The string can even be written to an external file that logs everything `TestRunner` outputs.
