@@ -314,19 +314,19 @@ function double(_num) {
     return _num * 2;
 }
 
-var _ex1 = new TestCase("double_example_1", function() {
+var _example_1 = new TestCase("double_example_1", function() {
     assertRaises(function() {
         double("make fail");
         show_message("This message will not show!"); // Doesn't run
     });
 });
-_ex1.run();
+_example_1.run();
 
-var _ex2 = new TestCase("double_example_2", function() {
+var _example_2 = new TestCase("double_example_2", function() {
     assertRaiseErrorValue(function() {
         double("make fail again");
         show_message("Like the previous case, this message will not show!");  // Doesn't run
     }, "double() \"num\" expected a real number, received string.");
 });
-_ex2.run();
+_example_2.run();
 ```
