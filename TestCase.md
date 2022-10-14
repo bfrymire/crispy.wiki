@@ -296,3 +296,36 @@ new TestCase("test_player_set_name_when_passing_real_number_raise_error_value", 
     }, "Player \"name\" expected a string, received number.");
 });
 ```
+
+<br>
+
+**Note About Raise Error Assertion Methods**
+
+Once the function passed to `assertRaises()` or `assertRaiseErrorValue()` throws an error for whatever reason, the assertion method will step out of the function and not run any further code in the function. Behind the scenes, the function passed to the raise error assertion methods is called inside a [try / catch](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Language_Features/try_catch_finally.htm) block. In full, Once the function's error message is caught, the assert method will step out of the function, the assertion will be ran, and the outcome will be logged. Any remaining code in the `TestCase.test` level will still be ran.
+
+**Example:**
+
+```gml
+function double(_num) {
+    if !is_real(_num) {
+        throw("double() \"num\" expected a real number, received " + typeof(_num) + ".");
+    }
+    return _num * 2;
+}
+
+var _ex1 = new TestCase("double_example_1", function() {
+    assertRaises(function() {
+        double("make fail");
+        show_message("This message will not show!"); // Doesn't run
+    });
+});
+_ex1.run();
+
+var _ex2 = new TestCase("double_example_2", function() {
+    assertRaiseErrorValue(function() {
+        double("make fail");
+        show_message("Like the previous case, this message will not show!");  // Doesn't run
+    }, "double() \"num\" expected a real number, received string.");
+});
+_ex2.run();
+```
