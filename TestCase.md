@@ -325,7 +325,7 @@ _example_1.run();
 var _example_2 = new TestCase("double_example_2", function() {
     assertRaiseErrorValue(function() {
         double("make fail again");
-        show_message("Like the previous case, this message will not show!");  // Doesn't run
+        show_message("Like the previous TestCase, this message will not show!");  // Doesn't run
     }, "double() \"num\" expected a real number, received string.");
 });
 _example_2.run();
