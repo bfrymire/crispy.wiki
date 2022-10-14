@@ -323,7 +323,7 @@ _ex1.run();
 
 var _ex2 = new TestCase("double_example_2", function() {
     assertRaiseErrorValue(function() {
-        double("make fail");
+        double("make fail again");
         show_message("Like the previous case, this message will not show!");  // Doesn't run
     }, "double() \"num\" expected a real number, received string.");
 });
