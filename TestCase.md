@@ -306,6 +306,7 @@ Once the function passed to `assertRaises()` or `assertRaiseErrorValue()` throws
 **Example:**
 
 ```gml
+// Function to be tested
 function double(_num) {
     if !is_real(_num) {
         throw("double() \"num\" expected a real number, received " + typeof(_num) + ".");
