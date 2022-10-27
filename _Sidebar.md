@@ -13,5 +13,5 @@
 * [setUp() and tearDown()](https://github.com/bfrymire/crispy/wiki/setUp()-and-tearDown())
 * [Discoverable Tests](https://github.com/bfrymire/crispy/wiki/Discoverable-Tests)
 * [Extending Crispy](https://github.com/bfrymire/crispy/wiki/Extending-Crispy)
-  * [Configuring TestRunner Output](Configuring TestRunner Output)
-  * [Quiet on Success, Verbose on Failure](Quiet on Success, Verbose on Failure)
+  * [Configuring TestRunner Output](https://github.com/bfrymire/crispy/wiki/Extending-Crispy#configuring-testrunner-output)
+  * [Quiet on Success, Verbose on Failure](https://github.com/bfrymire/crispy/wiki/Extending-Crispy#quiet-on-success-verbose-on-failure)
