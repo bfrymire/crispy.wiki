@@ -40,6 +40,7 @@ runner.tearDown(function() {
     if _failed_tests {
         var _text = "Number of Failed Tests: " + string(_failed_tests) + "\n\nTest Names:\n" + _failed_test_names;
         output(_text);
+        _text += "\n\nCheck output() location for more details of the failures.";
         show_message(_text);
     }
 });
