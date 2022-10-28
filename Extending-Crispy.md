@@ -29,7 +29,7 @@ runner.tearDown(function() {
     repeat (_len) {
         var _log = logs[i];
         if !_log.pass {
-            _failed_tests++;
+            ++_failed_tests;
             _failed_test_names += _log.name;
             if i != _len - 1 {
                 _failed_test_names += "\n";
