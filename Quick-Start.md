@@ -8,7 +8,7 @@ You can also drop the **.yymps** file downloaded from the [Releases](../releases
 
 ## Getting Started
 
-The most basic elements that Crispy needs to function are a TestRunner, [TestSuite](./TestSuite), and [TestCase](./TestCase).
+The most basic elements that Crispy needs to function are a [TestRunner](./TestRunner), [TestSuite](./TestSuite), and [TestCase](./TestCase).
 
 1. Create `TestRunner`
 1. Create `TestSuite`
