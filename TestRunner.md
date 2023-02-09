@@ -35,3 +35,37 @@ Adds a Log to the array of logs.
 
 <br>
 
+### .addTestSuite(test_suite)
+
+Adds TestSuite to array of suites.
+
+**Returns:** N/A
+
+| Argument | Type | Description |
+| ---- | ---- | ---- |
+| test_suite | Struct | TestSuite to add to suites |
+
+<br>
+
+### .hr([str, count])
+
+Creates string to be used as a horizontal row to visually separate output messages.
+
+**Returns:** String
+
+| Argument | Type | Description |
+| ---- | ---- | ---- |
+| str | String | String to concat _n_ times |
+| count | Real | Number of times to concat _str_ |
+
+<br>
+
+### .run()
+
+Runs test suites and logs results of tests.
+
+**Returns:** N/A
+
+| Argument | Type | Description |
+| ---- | ---- | ---- |
+| None |  |  |
