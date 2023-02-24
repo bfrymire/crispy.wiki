@@ -1,6 +1,6 @@
 There's a configuration file in the Crispy assets directory named `__crispy_config_macros`. This file holds constants that modify how Crispy handles different cases. For instance, what to print to the output when a test fails or whether passing tests should print out their test name.
 
-When updating Crispy versions, if you make changes to this file, make sure to carry over the changes to the new version if you made custom changes.
+When updating Crispy versions, if you made custom changes to this file, make sure to carry over the changes to the new version.
 
 | Name                                  | Default Value | Description |
 | ------------------------------------- | ------------- | -- |
