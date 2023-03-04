@@ -11,3 +11,7 @@ Unit testing is running tests on the smallest possible component of code, a unit
 Unit tests help future proof your code. While developing a new feature, you might accidentally and unknowingly break another feature in your project. Crispy can run your tests each time your game is ran and catch these errors for you before making it into production code.
 
 Even adding a small number of unit tests to your project can go a long way!
+
+## Can Crispy be used for Test Driven Development?
+
+Crispy would not be a suitable solution for TDD at the moment. A test that asserts a non-existing variable would throw an error and stop the game from running.
