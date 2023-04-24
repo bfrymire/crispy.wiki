@@ -75,6 +75,14 @@ runner.addTestSuite(suite);
 runner.run();
 ```
 
+The `player` variable is created once by the test's parent suite on run begin:
+
+```gml
+suite.onRunBegin(function() {
+    player = instance_create_depth(0, 0, 0, obj_player);
+});
+```
+
 In the give damage test, we get the player object via it's parent, `parent.player`:
 
 ```gml
@@ -82,13 +90,5 @@ test_give_damage = new TestCase("test_player_give_damage", function() {
     var _player = parent.player;
     _player.give_damage(1);
     assertEqual(_player.hp, 2);
-});
-```
-
-The `player` variable is created by the test's parent suite on run begin:
-
-```gml
-suite.onRunBegin(function() {
-    player = instance_create_depth(0, 0, 0, obj_player);
 });
 ```
