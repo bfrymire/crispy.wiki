@@ -47,7 +47,7 @@ Adds TestSuite to array of suites.
 
 <br>
 
-### .hr([str, count])
+### .hr([str], [count])
 
 Creates string to be used as a horizontal row to visually separate output messages.
 
