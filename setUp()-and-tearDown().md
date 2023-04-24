@@ -11,20 +11,20 @@ Provide a function to run during <samp>tearDown()</samp>. If anything other than
 ```gml
 // Create TestCase
 test_example = new TestCase("test_example", function() {
-    // The _number variable is defined in the setUp() function
-    assertEqual(_number, 24);
+    // The number variable is defined in the setUp() function
+    assertEqual(number, 24);
 });
 
 // Define setUp() function
 test_example.setUp(function() {
     // Here we're defining a variable to use in our test
-    _number = 24;
+    number = 24;
 });
 
 // Define tearDown() function
 test_example.tearDown(function() {
-    // We can call our _number variable in the tearDown() too
-    show_debug_message("Your number is: " + string(_number));
+    // We can call our number variable in the tearDown() too
+    show_debug_message("Your number is: " + string(number));
 });
 ```
 
