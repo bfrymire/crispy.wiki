@@ -44,13 +44,13 @@ suite = new TestSuite("suite");
 // The suite will be responsible for creating the player on run,
 // setting the player's health to full before each test, and
 // destroying the player after the suite is done running
-suite.onRunBegin(function() {
+suite.setUp(function() {
     player = instance_create_depth(0, 0, 0, obj_player);
 });
-suite.setUp(function() {
+suite.onRunBegin(function() {
     player.hp = player.hp_max;
 });
-suite.onRunEnd(function() {
+suite.tearDown(function() {
     instance_destroy(player);
 });
 
@@ -78,7 +78,7 @@ runner.run();
 The `player` variable is created once by the test's parent suite on run begin:
 
 ```gml
-suite.onRunBegin(function() {
+suite.setUp(function() {
     player = instance_create_depth(0, 0, 0, obj_player);
 });
 ```
