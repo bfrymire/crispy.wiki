@@ -64,7 +64,12 @@ Tests that `first` and `second` are equal.
 
 If `first` and `second` are not the same data type, the assertion fails and logs a message.
 
-**Note:** This method may not work as expected for some data types because it compares if the direct values are equal. In GameMaker, the contents of data types such as arrays or structs cannot be compared using equals _(==)_. This can be tested on your own by running the following:
+
+***
+**Note:**
+
+This method may not work as expected for some data types because it compares if the direct values are equal. In GameMaker, the contents of data types such as arrays or structs cannot be compared using equals _(==)_. This can be tested on your own by running the following:
+***
 
 ```gml
 show_message("Equal arrays: " + ([] == [] ? "true" : "false"));  // "Equal arrays: false"
@@ -96,7 +101,11 @@ new TestCase("test_example", function() {
 
 Tests that `first` and `second` are not equal.
 
-**Note:** See the note above in [assertEqual](#assertequalfirst-second-message).
+***
+**Note:**
+
+See the note above in [assertEqual](#assertequalfirst-second-message).
+***
 
 **Returns:** N/A
 
@@ -299,7 +308,8 @@ new TestCase("test_player_set_name_when_passing_real_number_raise_error_value", 
 
 <br>
 
-**Note About Raise Error Assertion Methods**
+***
+**Note:**
 
 Once the function passed to [`assertRaises()`](#assertraisesfunction-message) or [`assertRaiseErrorValue()`](#assertraiseerrorvaluefunction-value-message) throws an error for whatever reason, the assertion method will step out of the function and not run any further code in the function.
 
@@ -334,3 +344,4 @@ var _example_2 = new TestCase("double_example_2", function() {
 });
 _example_2.run();
 ```
+***
