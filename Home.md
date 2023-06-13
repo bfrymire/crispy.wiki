@@ -14,4 +14,4 @@ Even adding a small number of unit tests to your project can go a long way!
 
 ## Can Crispy be used for Test Driven Development?
 
-Crispy would not be a suitable solution for TDD at the moment. Outside of `assertRaises` and `assertRaiseErrorValue` assertion methods, a test case that throws an error will stop the game from running.
+Crispy would not be a suitable solution for TDD at the moment. Outside of [`assertRaises`](../TestCase#assertraisesfunction-message) and [`assertRaiseErrorValue`](../TestCase#assertraiseerrorvaluefunction-value-message) assertion methods, a test case that throws an error will stop the game from running.
