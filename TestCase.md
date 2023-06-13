@@ -69,7 +69,6 @@ If `first` and `second` are not the same data type, the assertion fails and logs
 **Note:**
 
 This method may not work as expected for some data types because it compares if the direct values are equal. In GameMaker, the contents of data types such as arrays or structs cannot be compared using equals _(==)_. This can be tested on your own by running the following:
-***
 
 ```gml
 show_message("Equal arrays: " + ([] == [] ? "true" : "false"));  // "Equal arrays: false"
@@ -77,6 +76,7 @@ show_message("Equal structs: " + ({} == {} ? "true" : "false")); // "Equal struc
 ```
 
 However, [array_equals()](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Variable_Functions/array_equals.htm) is a built-in function in GameMaker that can check if two arrays are equal. At this point, using [assertTrue()](#asserttrueexpression-message) or [assertFalse()](#assertfalseexpression-message) would be a better assertion method to use for your `TestCase`. There is currently no built-in function for checking if the contents of two structs are equal.
+***
 
 **Returns:** N/A
 
