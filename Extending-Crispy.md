@@ -18,7 +18,7 @@ However, this can be extended by writing your own functions that handle the stri
 
 As your project grows and more tests are added, more messages are printed to the [Output Window](https://manual.yoyogames.com/Introduction/The_Output_Window.htm). This will make the Output Window filled with a bunch of noise. You'll adapt to seeing the messages and begin to ignore them. You can overcome this by having a message box pop up only if a test failed.
 
-We can do so by passing a function to your `TestRunner.output()`, which will override the `output()` method of your `TestRunner`.
+We can do so by passing a function to your `TestRunner.tearDown()`, which will override the `tearDown()` method of your `TestRunner`.
 
 ```gml
 runner = new TestRunner("runner");
@@ -48,7 +48,7 @@ runner.tearDown(function() {
 });
 ```
 
-Now, if there happens to be any tests that fail, a message will pop up on the screen showing the names of the tests that failed. You may still have to search the Output Window for any errors, but with this method, you'll be sure to know if something failed.
+Now, if there happens to be any tests that fail after the runner is finished, a message will pop up on the screen showing the names of the tests that failed. You may still have to search the Output Window for any errors, but with this method, you'll be sure to know if something failed.
 
 ## Creating Fixtures
 
