@@ -1,1 +1,1 @@
-**TODO:** Create a diagram below that outlines the lifecycle Crispy goes through during its `run` function.
+**TODO:** Create a diagram below that outlines the lifecycle TestRunner goes through during its `run` function.
