@@ -301,7 +301,7 @@ new TestCase("test_player_set_name_when_passing_real_number_raise_error_value", 
 
 **Note About Raise Error Assertion Methods**
 
-Once the function passed to `assertRaises()` or `assertRaiseErrorValue()` throws an error for whatever reason, the assertion method will step out of the function and not run any further code in the function.
+Once the function passed to [`assertRaises()`](#assertraisesfunction-message) or [`assertRaiseErrorValue()`](#assertraiseerrorvaluefunction-value-message) throws an error for whatever reason, the assertion method will step out of the function and not run any further code in the function.
 
 Behind the scenes, the function passed to the raise error assertion methods is called inside a [try / catch](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Language_Features/try_catch_finally.htm) block.
 
