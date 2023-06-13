@@ -1,0 +1,1 @@
+**TODO:** Create a diagram below that outlines the lifecycle Crispy goes through during its `run` function.
