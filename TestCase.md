@@ -1,4 +1,4 @@
-# TestCase(name, func, [struct])
+# TestCase(name, func, [unpack])
 
 `TestCase()` is a constructor that creates a container for running a test and logs the outcome of the test.
 
@@ -6,7 +6,7 @@
 | -- | -- | -- |
 | name | String | Unique String to name the test |
 | func | Function | Function that runs the test assertion |
-| [struct] | Struct | Struct to be passed into `crispyStructUnpack()` |
+| [unpack] | Struct | Struct to be passed into `crispyStructUnpack()` |
 
 <br>
 
