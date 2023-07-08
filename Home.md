@@ -1,3 +1,9 @@
+<br>
+<div align="center">
+<img src="https://github.com/bfrymire/crispy/assets/20096702/2656b56e-d580-4c4d-a37a-f3476db31b78)">
+</div>
+<br>
+
 Crispy is a GameMaker unit testing framework that helps you test your code and keep it future proof.
 
 I first became interested in the idea of creating a unit testing library for GameMaker after watching this [video about how Minecraft handles its automated tests](https://youtu.be/vXaWOJTCYNg?t=48).
