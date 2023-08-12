@@ -333,7 +333,7 @@ In full, the test case runs, once an error message is caught in the test, the as
 // Function to be tested
 function double(_num) {
     if !is_real(_num) {
-        throw("double() \"num\" expected a real number, received " + typeof(_num) + ".");
+        throw("double() \"_num\" expected a real number, received " + typeof(_num) + ".");
     }
     return _num * 2;
 }
@@ -350,7 +350,7 @@ var _example_2 = new TestCase("double_example_2", function() {
     assertRaiseErrorValue(function() {
         double("make fail again");
         show_message("Like the previous TestCase, this message will not show!");  // Doesn't run
-    }, "double() \"num\" expected a real number, received string.");
+    }, "double() \"_num\" expected a real number, received string.");
 });
 _example_2.run();
 ```
