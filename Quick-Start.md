@@ -1,10 +1,27 @@
 ## Installation
 
-1. [Download the **.yymps** file](../releases/latest)
-1. Import the **.yymps** file into your project from the top menu
+1. [Download the **.yymps** file](../releases/latest) of the latest version of Crispy.
+
+![firefox_p5qSCU5Vht](https://github.com/bfrymire/crispy/assets/20096702/2f38a90c-fbe2-409e-8d64-900e5d3409c5)
+
+> ℹ️ **_Note:_** All previous versions of Crispy are also available on the [Releases page](../releases).
+
+2. Import the **.yymps** file into your project from the top menu:
     * Tools **>** Import Local Package
 
-You can also drop the **.yymps** file downloaded from the [Releases](../releases/latest) tab directly onto your GameMaker IDE and follow the prompts to import the entire Crispy Group.
+![GameMaker-LTS_RLAnUp9ukR](https://github.com/bfrymire/crispy/assets/20096702/ca73e021-0c1e-4055-8270-8a6de78d2925)
+
+> ℹ️ **_Note:_** The **.yymps** file can also be dropped directly onto your GameMaker IDE to import.
+>
+> When the message box for _Asset Package Detected_ pops up, click _Yes_.
+
+3. A resource selection box will pop up asking you to select the resources from the asset package to import. You want to import all of Crispy's resources.
+
+Clicking on the _Add All_ button will select all of Crispy's resources to be imported. After all of Crispy's resources are selected, click _Import_.
+
+https://github.com/bfrymire/crispy/assets/20096702/90538237-5de3-45bd-a0bd-c6f93f10ff5a
+
+Crispy is now imported in your project and ready for use! For further help with GameMaker's package import, [check the manual for Local Asset Packages](https://manual.yoyogames.com/IDE_Tools/Local_Asset_Packages.htm); Specifically the section about **Importing An Asset Package**.
 
 ## Getting Started
 
