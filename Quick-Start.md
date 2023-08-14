@@ -19,6 +19,8 @@
 
 Clicking on the _Add All_ button will select all of Crispy's resources to be imported. After all of Crispy's resources are selected, click _Import_.
 
+Here is a video demonstrating the installation steps above by dragging the **.yymps** file onto the GameMaker IDE:
+
 https://github.com/bfrymire/crispy/assets/20096702/90538237-5de3-45bd-a0bd-c6f93f10ff5a
 
 Crispy is now imported in your project and ready for use! For further help with GameMaker's package import, [check the manual for Local Asset Packages](https://manual.yoyogames.com/IDE_Tools/Local_Asset_Packages.htm); Specifically the section about **Importing An Asset Package**.
