@@ -5,6 +5,7 @@
 ![firefox_p5qSCU5Vht](https://github.com/bfrymire/crispy/assets/20096702/2f38a90c-fbe2-409e-8d64-900e5d3409c5)
 
 > ℹ️ **_Note:_** All previous versions of Crispy are also available on the [Releases page](../releases).
+>
 > However, it's recommended to stay up-to-date with the [latest Release](https://github.com/bfrymire/crispy/releases/latest).
 
 2. Import the **.yymps** file into your project from the top menu:
