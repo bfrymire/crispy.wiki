@@ -27,6 +27,16 @@ https://github.com/bfrymire/crispy/assets/20096702/90538237-5de3-45bd-a0bd-c6f93
 
 Crispy is now imported in your project and ready for use! For further help with GameMaker's package import, [check the manual for Local Asset Packages](https://manual.yoyogames.com/IDE_Tools/Local_Asset_Packages.htm); Specifically the section about **Importing An Asset Package**.
 
+## Updating Your Crispy Version
+
+When updating Crispy if it is already imported into your system, it's best to start new. Keep in mind that if you made any modifications to the `__crispy_config_macros` script, to save them and move them over to the new file.
+
+1. Select the Crispy asset group and delete it.
+1. Import Crispy like the [Installation steps](./#Installation).
+1. Move any previous changes from your `__crispy_config_macros` script to the new script
+
+You should now be running a fresh Crispy installation with your previous config settings.
+
 ## Getting Started
 
 The most basic elements that Crispy needs to function are a [TestRunner](./TestRunner), [TestSuite](./TestSuite), and [TestCase](./TestCase).
