@@ -29,7 +29,7 @@ Crispy is now imported in your project and ready for use! For further help with 
 
 ## Updating Your Crispy Version
 
-When updating Crispy if it is already imported into your system, it's best to start new. Keep in mind that if you made any modifications to the `__crispy_config_macros` script, to save them and move them over to the new file.
+When updating Crispy if it is already imported into your project, it's best to delete it and start fresh! Keep in mind that if you made any modifications to the `__crispy_config_macros` script, to save them and move them over to the new file.
 
 1. Select the Crispy asset group and delete it.
 1. Import Crispy like the [Installation steps](https://github.com/bfrymire/crispy/wiki/Quick-Start#installation).
