@@ -12,5 +12,6 @@ When updating Crispy versions, if you made custom changes to this file, make sur
 | `CRISPY_FAIL_MSG_SILENT`              | `"F"`         | Output string when an assertion fails silently |
 | `CRISPY_PASS_MSG_VERBOSE`             | `"ok"`        | Output string when an assertion passes verbosely |
 | `CRISPY_FAIL_MSG_VERBOSE`             | `"Fail"`      | Output string when an assertion fails verbosely |
+| `CRISPY_STATUS_OUTPUT_LENGTH`         | `150`         | Number of characters per line when outputting TestCase statuses|
 | `CRISPY_SILENCE_PASSING_TESTS_OUTPUT` | `false`       | Enables silencing passing test messages |
-| `CRISPY_STRUCT_UNPACK_ALLOW_DUNDER`   | `false`       | Enables dunder variables to be overwritten when using crispyStructUnpack. **Note: Will be deprecated in the future.** |
+| `CRISPY_STRUCT_UNPACK_ALLOW_DUNDER`   | `false`       | Enables double underscore variables to be overwritten when using crispyStructUnpack. **Note: Will be deprecated in the future.** |
