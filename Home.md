@@ -29,4 +29,35 @@ Even adding a small number of unit tests to your project can go a long way!
 
 ## Can Crispy be used for Test Driven Development?
 
-Crispy would not be a suitable solution for true TDD at the moment. Outside of [`assertRaises`](./TestCase#assertraisesfunction-message) and [`assertRaiseErrorValue`](./TestCase#assertraiseerrorvaluefunction-value-message) assertion methods, a test case that throws an error will stop the game from running.
+It's possible to do TDD with Crispy. GameMaker will normally throw errors on code that's error prone.
+
+As an alternative, you can create a [exception_unhandled_handler()](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Debugging/exception_unhandled_handler.htm) to catch any errors and display them in the Output Window.
+
+```gml
+runner = new TestRunner("runner");
+// Save the previous exception handler
+runner.__exception_unhandled_handler
+// Sets the exception handler to run 
+runner.setUp(function() {
+    exception_unhandled_handler(function(e) {
+        var _t = "Crispy: an error has occurred\n";
+        _t += "--------------------------------------------------------------\n";
+        _t += e.message + "\n";
+        _t += "--------------------------------------------------------------\n";
+        _t += e.longMessage + "\n";
+        _t += "At " + e.script + " line " + string(e.line) + "\n";
+        var _len = array_length(e.stacktrace);
+        for(var i = 0; i < _len; ++i) {
+            _t += "    " + e.stacktrace[i];
+            if i < _len - 1 {
+                _t += "\n";
+            }
+        }
+        return 0;
+    });
+});
+// Resets the exception handler after tests are run
+runner.tearDown(function() {
+    exception_unhandled_handler(__exception_unhandled_handler);
+});
+```
