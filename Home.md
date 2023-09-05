@@ -36,7 +36,7 @@ As an alternative, you can create a [exception_unhandled_handler()](https://manu
 ```gml
 runner = new TestRunner("runner");
 // Save the previous exception handler
-runner.__exception_unhandled_handler
+runner.__exception_unhandled_handler = exception_unhandled_handler();
 // Sets the exception handler to run 
 runner.setUp(function() {
     exception_unhandled_handler(function(e) {
