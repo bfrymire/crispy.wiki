@@ -31,7 +31,7 @@ Even adding a small number of unit tests to your project can go a long way!
 
 It's possible to do TDD with Crispy. GameMaker will normally throw errors on code that's error prone.
 
-As an alternative, you can create a [exception_unhandled_handler()](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Debugging/exception_unhandled_handler.htm) to catch any errors and display them in the Output Window. Errors will be caught, but your game will continue to function after any errors.
+As an alternative, you can create a [exception_unhandled_handler()](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Debugging/exception_unhandled_handler.htm) to catch any errors and display them in the Output Window. Errors will be caught, but your project will continue to function after any errors.
 
 ```gml
 runner = new TestRunner("runner");
