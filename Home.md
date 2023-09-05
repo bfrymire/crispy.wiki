@@ -45,7 +45,7 @@ runner.setUp(function() {
         _t += e.message + "\n";
         _t += "--------------------------------------------------------------\n";
         _t += e.longMessage + "\n";
-        _t += "At " + e.script + " line " + string(e.line) + "\n";
+        _t += "At " + e.script + " line " + string(e.line) + "\n\n";
         var _len = array_length(e.stacktrace);
         for(var i = 0; i < _len; ++i) {
             _t += "    " + e.stacktrace[i];
