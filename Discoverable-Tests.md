@@ -14,12 +14,7 @@ If no <samp>TestSuite</samp> is passed into the function, one will be created wi
 <br>
 String that script functions need to start with in order to be discoverable. Cannot be an empty string.
 
-----
-
-<b>Note:</b>
-
-Test scripts are discovered by checking a range of ID numbers where scripts and their contained functions would be found. There is currently no way in the language to distinct a script from its contained functions. This makes it possible to have the entire script accidentally added as a <samp>TestCase</samp> test.
-
-To prevent this, do not name scripts by the same naming convention when running <samp>TestRunner.discover()</samp>. Remember that by default, <samp>script_name_start</samp> is "test\_", but this value can be manually changed each time <samp>discover()</samp> is ran.
-
-----
+> [!NOTE]
+> Test scripts are discovered by checking a range of ID numbers where scripts and their contained functions would be found. There is currently no way in the language to distinct a script from its contained functions. This makes it possible to have the entire script accidentally added as a <samp>TestCase</samp> test.
+>
+> To prevent this, do not name scripts by the same naming convention when running <samp>TestRunner.discover()</samp>. Remember that by default, <samp>script_name_start</samp> is "test\_", but this value can be manually changed each time <samp>discover()</samp> is ran.

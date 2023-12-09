@@ -65,28 +65,25 @@ Tests that `first` and `second` are equal.
 If `first` and `second` are not the same data type, the assertion fails and logs a message.
 
 
-***
-**Note:**
-
-This method may not work as expected for some data types because it compares if the direct values are equal. In GameMaker, the contents of data types such as arrays or structs cannot be compared using equals _(==)_. This can be tested on your own by running the following:
-
-```gml
-show_message("Equal arrays: " + ([] == [] ? "true" : "false"));  // "Equal arrays: false"
-show_message("Equal structs: " + ({} == {} ? "true" : "false")); // "Equal structs: false"
-```
-
-However, [array_equals()](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Variable_Functions/array_equals.htm) is a built-in function in GameMaker that can check if two arrays are equal. At this point, using [assertTrue()](#asserttrueexpression-message) or [assertFalse()](#assertfalseexpression-message) would be a better assertion method to use for your `TestCase`.
-
-**Example:**
-
-```gml
-new TestCase("test_equal_arrays", function() {
-    assertTrue(array_equals([], []), "Expected two empty arrays to have equal contents.");
-});
-```
-
-There is currently no built-in function for checking if the contents of two structs are equal.
-***
+> [!NOTE]
+> This method may not work as expected for some data types because it compares if the direct values are equal. In GameMaker, the contents of data types such as arrays or structs cannot be compared using equals _(==)_. This can be tested on your own by running the following:
+>
+> ```gml
+> show_message("Equal arrays: " + ([] == [] ? "true" : "false"));  // "Equal arrays: false"
+> show_message("Equal structs: " + ({} == {} ? "true" : "false")); // "Equal structs: false"
+> ```
+>
+> However, [array_equals()](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Variable_Functions/array_equals.htm) is a built-in function in GameMaker that can check if two arrays are equal. At this point, using [assertTrue()](#asserttrueexpression-message) or [assertFalse()](#assertfalseexpression-message) would be a better assertion method to use for your `TestCase`.
+>
+> **Example:**
+>
+> ```gml
+> new TestCase("test_equal_arrays", function() {
+>     assertTrue(array_equals([], []), "Expected two empty arrays to have equal contents.");
+> });
+> ```
+>
+> There is currently no built-in function for checking if the contents of two structs are equal.
 
 **Returns:** N/A
 
@@ -111,11 +108,8 @@ new TestCase("test_example", function() {
 
 Tests that `first` and `second` are not equal.
 
-***
-**Note:**
-
-See the note above in [assertEqual](#assertequalfirst-second-message).
-***
+> [!NOTE]
+> See the note above in [assertEqual](#assertequalfirst-second-message).
 
 **Returns:** N/A
 
@@ -318,40 +312,37 @@ new TestCase("test_player_set_name_when_passing_real_number_raise_error_value", 
 
 <br>
 
-***
-**Note:**
-
-Once the function passed to [`assertRaises()`](#assertraisesfunction-message) or [`assertRaiseErrorValue()`](#assertraiseerrorvaluefunction-value-message) throws an error for whatever reason, the assertion method will step out of the function and not run any further code in the function.
-
-Behind the scenes, the function passed to the raise error assertion methods is called inside a [try / catch](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Language_Features/try_catch_finally.htm) block.
-
-In full, the test case runs, once an error message is caught in the test, the assert method will break out of the test early, the assertion will be ran against the error, and the outcome will be logged. Any remaining code in the `TestCase.test` function will cease to run after an error is thrown.
-
-**Example:**
-
-```gml
-// Function to be tested
-function double(_num) {
-    if !is_real(_num) {
-        throw("double() \"_num\" expected a real number, received " + typeof(_num) + ".");
-    }
-    return _num * 2;
-}
-
-var _example_1 = new TestCase("double_example_1", function() {
-    assertRaises(function() {
-        double("make fail");
-        show_message("This message will not show!"); // Doesn't run
-    });
-});
-_example_1.run();
-
-var _example_2 = new TestCase("double_example_2", function() {
-    assertRaiseErrorValue(function() {
-        double("make fail again");
-        show_message("Like the previous TestCase, this message will not show!");  // Doesn't run
-    }, "double() \"_num\" expected a real number, received string.");
-});
-_example_2.run();
-```
-***
+> [!NOTE]
+> Once the function passed to [`assertRaises()`](#assertraisesfunction-message) or [`assertRaiseErrorValue()`](#assertraiseerrorvaluefunction-value-message) throws an error for whatever reason, the assertion method will step out of the function and not run any further code in the function.
+>
+> Behind the scenes, the function passed to the raise error assertion methods is called inside a [try / catch](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Language_Features/try_catch_finally.htm) block.
+>
+> In full, the test case runs, once an error message is caught in the test, the assert method will break out of the test early, the assertion will be ran against the error, and the outcome will be logged. Any remaining code in the `TestCase.test` function will cease to run after an error is thrown.
+>
+> **Example:**
+>
+> ```gml
+> // Function to be tested
+> function double(_num) {
+>     if !is_real(_num) {
+>         throw("double() \"_num\" expected a real number, received " + typeof(_num) + ".");
+>     }
+>     return _num * 2;
+> }
+>
+> var _example_1 = new TestCase("double_example_1", function() {
+>     assertRaises(function() {
+>         double("make fail");
+>         show_message("This message will not show!"); // Doesn't run
+>     });
+> });
+> _example_1.run();
+>
+> var _example_2 = new TestCase("double_example_2", function() {
+>     assertRaiseErrorValue(function() {
+>         double("make fail again");
+>         show_message("Like the previous TestCase, this message will not show!");  // Doesn't run
+>     }, "double() \"_num\" expected a real number, received string.");
+> });
+> _example_2.run();
+> ```

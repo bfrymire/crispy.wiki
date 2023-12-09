@@ -4,7 +4,8 @@
 
 ![firefox_p5qSCU5Vht](https://github.com/bfrymire/crispy/assets/20096702/2f38a90c-fbe2-409e-8d64-900e5d3409c5)
 
-> ℹ️ **_Note:_** All previous versions of Crispy are also available on the [Releases page](../releases).
+> [!NOTE]
+> All previous versions of Crispy are also available on the [Releases page](../releases).
 >
 > However, it's recommended to stay up-to-date with the [latest Release](https://github.com/bfrymire/crispy/releases/latest).
 
@@ -13,7 +14,8 @@
 
 ![GameMaker-LTS_RLAnUp9ukR](https://github.com/bfrymire/crispy/assets/20096702/ca73e021-0c1e-4055-8270-8a6de78d2925)
 
-> ℹ️ **_Note:_** The **.yymps** file can also be dropped directly onto your GameMaker IDE to import.
+> [!NOTE]
+> The **.yymps** file can also be dropped directly onto your GameMaker IDE to import.
 >
 > When the message box for _Asset Package Detected_ pops up, click _Yes_.
 
