@@ -72,6 +72,3 @@ suite.tearDown(function() {
     instance_destroy(player);
 });
 ```
-
-<br>
-
