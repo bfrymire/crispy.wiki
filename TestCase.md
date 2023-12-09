@@ -66,7 +66,7 @@ If `first` and `second` are not the same data type, the assertion fails and logs
 
 
 > [!NOTE]
-> This method may not work as expected for some data types because it compares if the direct values are equal. In GameMaker, the contents of data types such as arrays or structs cannot be compared using equals _(==)_. This can be tested on your own by running the following:
+> This method may not work as expected for some data types because it compares if the direct values are equal. In GameMaker, the contents of data types such as arrays or structs cannot be compared using equals _(==)_. This can be tested on your own by running the following code:
 >
 > ```gml
 > show_message("Equal arrays: " + ([] == [] ? "true" : "false"));  // "Equal arrays: false"
