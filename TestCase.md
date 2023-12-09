@@ -64,7 +64,6 @@ Tests that `first` and `second` are equal.
 
 If `first` and `second` are not the same data type, the assertion fails and logs a message.
 
-
 > [!NOTE]
 > This method may not work as expected for some data types because it compares if the direct values are equal. In GameMaker, the contents of data types such as arrays or structs cannot be compared using equals _(==)_. This can be tested on your own by running the following:
 >
